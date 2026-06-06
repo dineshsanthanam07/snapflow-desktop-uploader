@@ -1,0 +1,116 @@
+.login-screen {
+  width: 100vw;
+  height: 100vh;
+  padding: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-grid {
+  width: min(1180px, 100%);
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 28px;
+}
+
+.login-hero,
+.login-panel {
+  padding: 42px;
+}
+
+.brand-mark {
+  width: 62px;
+  height: 62px;
+  border-radius: 22px;
+  background: white;
+  color: #020617;
+  display: grid;
+  place-items: center;
+  font-size: 28px;
+  font-weight: 900;
+}
+
+.eyebrow {
+  margin: 26px 0 0;
+  color: #93c5fd;
+  text-transform: uppercase;
+  letter-spacing: 0.28em;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.login-hero h1 {
+  margin: 18px 0 0;
+  font-size: 56px;
+  line-height: 0.95;
+  letter-spacing: -0.06em;
+  max-width: 650px;
+}
+
+.hero-copy,
+.panel-copy {
+  margin-top: 22px;
+  color: #cbd5e1;
+  line-height: 1.7;
+  font-size: 16px;
+}
+
+.hero-stats {
+  margin-top: 42px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.hero-stats div {
+  padding: 20px;
+  border-radius: 24px;
+  background: rgba(2, 6, 23, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.hero-stats strong {
+  display: block;
+  font-size: 26px;
+}
+
+.hero-stats span {
+  display: block;
+  margin-top: 6px;
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.login-panel h2 {
+  margin: 16px 0 0;
+  font-size: 34px;
+  letter-spacing: -0.04em;
+}
+
+.form-stack {
+  margin-top: 34px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.status-card {
+  margin-top: 30px;
+  padding: 18px;
+  border-radius: 22px;
+  background: rgba(2, 6, 23, 0.46);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #bbf7d0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.status-dot {
+  width: 10px;
+  height: 10px;
+  background: #22c55e;
+  border-radius: 999px;
+  box-shadow: 0 0 18px #22c55e;
+}
